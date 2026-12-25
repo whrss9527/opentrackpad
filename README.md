@@ -97,4 +97,4 @@ Magic Trackpad 需要已有可用的精确式触摸板驱动。这个源码仓�
 
 ## 许可证与来源
 
-项目采用 MIT 许可。三指拖移基于 [yuyisheshen/ThreeFingerDrag-Windows](https://github.com/yuyisheshen/ThreeFingerDrag-Windows) 的 MIT 实现，完整版权声明保存在 `licenses/ThreeFingerDrag-MIT.txt`。第三方边界见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+本项目的原创部分采用 [MITNC-1.1](LICENSE.txt) 许可。三指拖移基于 [yuyisheshen/ThreeFingerDrag-Windows](https://github.com/yuyisheshen/ThreeFingerDrag-Windows) 的 MIT 实现，完整版权声明保存在 `licenses/ThreeFingerDrag-MIT.txt`。第三方边界见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。

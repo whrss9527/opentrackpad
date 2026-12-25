@@ -8,4 +8,4 @@
 
 旧电脑上为迁移和恢复保留的 Magic Utilities 安装器、卸载器、驱动备份、配置及日志，不属于这个源码项目，也不包含在默认便携包中。项目不修改或分发其授权资料。
 
-Open Trackpad 的薄荷渐变标识、SVG、ICO 和界面图形为本项目原创，采用项目 MIT 许可；不包含 Apple 或 MacPaw 的图标资产。
+Open Trackpad 的薄荷渐变标识、SVG、ICO 和界面图形为本项目原创，采用 [MITNC-1.1](LICENSE.txt) 许可；不包含 Apple 或 MacPaw 的图标资产。
